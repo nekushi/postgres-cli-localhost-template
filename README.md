@@ -1,6 +1,5 @@
-Template for postgres in cli using Nextjs.
-<br />
-<br />
+# Template for postgres in cli using Nextjs.
+
 <b>We are assuming that you already have Postgres in your device.</b> To check, try to run `psql --version` in your cli to see your current psql version.
 
 ## Install:
@@ -11,7 +10,7 @@ Template for postgres in cli using Nextjs.
 
 ## Things to do:
 
-- .env\* to the .gitignore // hide
+- .env\* to the .gitignore
 - EDIT your env file: change those parameters within the angle brackets.
 
 ## PSQL commands:
@@ -24,6 +23,6 @@ Template for postgres in cli using Nextjs.
 - `SET search_path to <your-schema>;` // to connect to you schema
 - `SHOW search_path;` // show current schema
 - `\dt` // show list of tables within that schema
-- `SQL commands` // eg. SELECT \* FROM `full.schema`
+- `SQL commands` // eg. SELECT \* FROM `full.schema`;
 - `\q` // to quit or terminate cli
 - `\! cls` // clear cli
