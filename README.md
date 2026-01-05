@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Template for postgres in cli using Nextjs.
+<br />
+<br />
+<b>We are assuming that you already have Postgres in your device.</b> To check, try to run `psql --version` in your cli to see your current psql version.
 
-## Getting Started
+## Install:
 
-First, run the development server:
+- npm i
+- npm i pg
+- npm i --save-dev @types/pg
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Things to do:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- .env\* to the .gitignore // hide
+- EDIT your env file: change those parameters within the angle brackets.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## PSQL commands:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `psql -U postgres` // to connect to your postgres localhost
+- `\l` // show list of databases
+- `CREATE DATABASE <dbName>;` // to create db
+- `\c <dbName>` // to connect to database
+- `\dn` // show list of schemas
+- `SET search_path to <your-schema>;` // to connect to you schema
+- `SHOW search_path;` // show current schema
+- `\dt` // show list of tables within that schema
+- `SQL commands` // eg. SELECT \* FROM `full.schema`
+- `\q` // to quit or terminate cli
+- `\! cls` // clear cli
